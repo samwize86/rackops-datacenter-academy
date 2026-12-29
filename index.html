@@ -142,7 +142,7 @@
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
 
   <!-- TOP COMMAND HEADER -->
-  <header class="sticky top-0 z-30 bg-[var(--card)] border-b border-[var(--border)] px-3 sm:px-5 py-2.5">
+  <header class="lg:sticky lg:top-0 z-30 bg-[var(--card)] border-b border-[var(--border)] px-3 sm:px-5 py-2.5">
     <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2">
       <!-- Brand & Rank -->
       <div class="flex items-center gap-3 min-w-0">
@@ -210,7 +210,7 @@
   <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm pointer-events-none"></div>
 
   <!-- MOBILE SUB-VIEW TABS (visible < 1024px in ops/sandbox) -->
-  <div id="mobile-pane-bar" class="lg:hidden sticky top-0 z-20 bg-[var(--card)] border-b border-[var(--border)] px-3 py-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap shadow-sm">
+  <div id="mobile-pane-bar" class="lg:hidden sticky top-0 z-30 bg-[var(--card)] border-b border-[var(--border)] px-3 py-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap shadow-sm">
     <button onclick="setMobilePane('ticket')" id="mob-tab-ticket" class="px-3 py-1.5 rounded text-xs font-semibold">Tickets / SOP</button>
     <button onclick="setMobilePane('rack')" id="mob-tab-rack" class="px-3 py-1.5 rounded text-xs font-semibold">Rack Bay</button>
     <button onclick="setMobilePane('tools')" id="mob-tab-tools" class="px-3 py-1.5 rounded text-xs font-semibold">Tools &amp; Parts</button>
